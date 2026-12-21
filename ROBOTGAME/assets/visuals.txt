@@ -1,0 +1,9 @@
+player  @ 92  @ 92  @ 92  @ 92
+enemy   R 37  R 91  R 37  R 37
+wall    # 37  # 37  X 96  # 37
+factory F 95  F 95  F 96  F 95
+status  ! 33  ! 33  ! 33  ! 93
+cost2   2 33  2 33  2 33  2 33
+cost3   3 33  3 33  3 33  3 33
+floor   . 0   . 0   . 0   . 0
+fog     ? 90  ? 90  ? 90  ? 90
