@@ -1,0 +1,13 @@
+north w
+south s
+west a
+east d
+ability f
+item i
+end e
+view v
+learn u
+upgrade g
+save k
+load l
+menu q
